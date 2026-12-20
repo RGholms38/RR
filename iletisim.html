@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>İletişim | 1969 Mustang Boss 429</title>
+    <link rel="stylesheet" href="stil1.css">
+</head>
+<body>
+
+    <header>
+        <a href="/index.html" class="logo">BOSS 429</a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Ana Sayfa</a></li>
+                <li><a href="ozellikler.html">Teknik Özellikler</a></li>
+                <li><a href="galeri.html">Galeri</a></li>
+                <li><a href="iletisim.html">İletişim</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h1>İletişim</h1>
+        <p>1969 Mustang Boss 429 hakkında soruların veya görüşlerin için bize ulaşabilirsin.</p>
+
+        <div class="iletişim-grid">
+            <div class="bilgi-kutu">
+                <h3>İletişim Bilgileri</h3>
+                <p><strong>Adres:</strong> 1 American Rd, Dearborn, MI 48126, Amerika Birleşik Devletleri </p>
+                <p><strong>E-posta:</strong> fordboss429@ford.com</p>
+                <p><strong>Telefon:</strong> +131-3322-3000</p>
+                <p><strong>Instagram:</strong> <a href="https://www.instagram.com/ford/" target="_blank" rel="noopener noreferrer">Ford Instagram</a></p>
+            </div>
+
+           <form onsubmit="event.preventDefault(); document.getElementById('kutu').style.display='flex'; this.reset();">
+
+
+                <label for="ad">Adın Soyadın:</label>
+                <input type="text" id="ad" name="ad" placeholder="Adını yazınız..." required>
+
+                <label for="email">E-posta Adresin:</label>
+                <input type="email" id="email" name="email" placeholder="örnek@mail.com" required>
+
+                <label for="mesaj">Mesajın:</label>
+                <textarea id="mesaj" name="mesaj" rows="4" placeholder="Mesajını buraya yazınız..." required></textarea>
+
+                <button type="submit">Gönder</button>
+                
+            </form>
+            <div id="kutu" class="bildirim-kutusu">
+    <span>Mesajınız alınmıştır!</span>
+    <span class="kapat-btn" onclick="this.parentElement.style.display='none'">&times;</span>
+</div>
+
+        </div>
+
+        <h2>Konum</h2>
+        <div class="medya-kutu">
+            <iframe src="https://maps.google.com/maps?q=Ford%20World%20Headquarters,%20Dearborn,%20MI&t=&z=13&ie=UTF8&iwloc=&output=embed" title="Konum Haritası" allowfullscreen></iframe>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 BOSS 429 Garaj - Tüm Hakları Saklıdır.</p>
+    </footer>
+
+</body>
+</html>
